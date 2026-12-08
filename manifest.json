@@ -1,16 +1,16 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.69.0",
+  "version": "0.70.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.69.0/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.70.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Accounts: a new tab that shows your real bank payments beside the subscriptions you track.",
-    "Import an HSBC statement (CSV) and each payment lines up with the subscription it pays, or you assign it by hand."
+    "Accounts: fold an account away to tidy the list, or filter its payments to just your subscriptions or just the ones you have not assigned yet.",
+    "Smart filters: any shop that shows up more than once in your statement becomes its own one-tap filter, with a running total for the month."
   ],
   "listed": false,
   "audience": "dev",

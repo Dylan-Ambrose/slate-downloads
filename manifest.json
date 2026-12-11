@@ -1,17 +1,16 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.75.0",
+  "version": "0.75.1",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.75.0/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.75.1/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Today is the new home: the day in rows, a brief for the step in hand that one click hands to an assistant, and an ask box at the foot.",
-    "A first-run setup finds your company at Companies House and fills in its dates, one question a screen.",
-    "Company logos show without a Brandfetch key of your own, and the accounts date moves on each year instead of showing as overdue."
+    "Slate and Slate Notes open again on Windows for everyone who switched on crash reports",
+    "A web link on a line of its own shows as its card in a note"
   ],
   "listed": false,
   "audience": "dev",

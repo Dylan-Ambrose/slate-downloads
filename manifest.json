@@ -14,11 +14,11 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.78.2",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.2/Slate.dmg",
+    "version": "0.78.3",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.3/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
     "notes": [
-      "The assistant has a new face: a small pebble that blinks, breathes and changes its eyes with its mood. While it thinks, a comet loops round it. With Reduce Motion on, it holds still."
+      "The assistant is bigger and livelier: now and then it looks around, winks, hops or squishes while it waits. The pebble now stands in for the old S logo everywhere, and Slate and Slate Notes have new icons."
     ]
   }
 }

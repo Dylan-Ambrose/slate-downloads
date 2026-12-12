@@ -14,11 +14,11 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.78.6",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.6/Slate.dmg",
+    "version": "0.78.7",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.7/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
     "notes": [
-      "Click any step on Today to open it and see its brief or suggestions. Your learning routine now gets them too, from the morning plan."
+      "Send a brief to Claude Code from Today and it now does the work itself, and the brief says when it is on it and when it is done."
     ]
   }
 }

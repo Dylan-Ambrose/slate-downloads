@@ -14,11 +14,11 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.78.1",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.1/Slate.dmg",
+    "version": "0.78.2",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.2/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
     "notes": [
-      "Ergo is no longer part of Slate: the assistant stops looking for your plan in Ergo, and nothing in Slate reads or changes Ergo's files."
+      "The assistant has a new face: a small pebble that blinks, breathes and changes its eyes with its mood. While it thinks, a comet loops round it. With Reduce Motion on, it holds still."
     ]
   }
 }

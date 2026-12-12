@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.79.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.79.0/Slate.dmg",
+    "version": "0.79.1",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.79.1/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Run on my Mac: send a brief from Slate on your iPhone and Claude Code runs it here."
+    "notes": "Assistant buttons on Today now spread smoothly without making the task list recalculate its layout during hover."
   }
 }

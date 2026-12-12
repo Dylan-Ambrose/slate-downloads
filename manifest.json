@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.78.8",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.8/Slate.dmg",
+    "version": "0.78.9",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.9/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Money's hidden charts now have a cross pebble guarding them, with a cheeky line beside the Touch ID button. Its eyes follow your pointer."
+    "notes": "The pebble guarding Money's hidden charts now has a big bank of cheeky lines, so it rarely says the same thing twice."
   }
 }

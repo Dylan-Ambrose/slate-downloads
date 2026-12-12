@@ -14,11 +14,11 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.78.5",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.5/Slate.dmg",
+    "version": "0.78.6",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.6/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
     "notes": [
-      "The assistant's pebble is much bigger in the chat and on the notes page, and the spin when you connect an assistant is cleaner."
+      "Click any step on Today to open it and see its brief or suggestions. Your learning routine now gets them too, from the morning plan."
     ]
   }
 }

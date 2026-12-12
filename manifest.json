@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.78.9",
+  "version": "0.79.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.9/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.79.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "The pebble guarding Money's hidden charts now has a big bank of cheeky lines, so it rarely says the same thing twice."
+    "Run on my Mac: send a brief from Slate on your iPhone and Claude Code runs it here."
   ],
   "listed": false,
   "audience": "dev",

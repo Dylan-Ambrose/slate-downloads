@@ -14,11 +14,11 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.78.4",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.4/Slate.dmg",
+    "version": "0.78.5",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.5/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
     "notes": [
-      "The setup has the pebble beside each question. Connect an assistant and it drops in among the circles and spins round in 3D with rings orbiting it. Its eyes now follow your pointer everywhere, and the corner logo is gone from the setup."
+      "The assistant's pebble is much bigger in the chat and on the notes page, and the spin when you connect an assistant is cleaner."
     ]
   }
 }

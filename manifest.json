@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.78.2",
+  "version": "0.78.3",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.2/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.78.3/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "The assistant has a new face: a small pebble that blinks, breathes and changes its eyes with its mood. While it thinks, a comet loops round it. With Reduce Motion on, it holds still."
+    "The assistant is bigger and livelier: now and then it looks around, winks, hops or squishes while it waits. The pebble now stands in for the old S logo everywhere, and Slate and Slate Notes have new icons."
   ],
   "listed": false,
   "audience": "dev",

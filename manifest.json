@@ -1,16 +1,18 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.79.1",
+  "version": "0.80.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.79.1/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.80.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Smoother assistant hover on Today",
-    "Assistant buttons now spread without repeatedly laying out the task list."
+    "Every setting now syncs across your computers and phone.",
+    "T3 Code can be picked as your assistant.",
+    "On Windows, Today's quick row finds your browser and your assistant's app.",
+    "Working towards on Today opens Roadmaps."
   ],
   "listed": false,
   "audience": "dev",

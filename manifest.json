@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.83.1",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.83.1/Slate.dmg",
+    "version": "0.83.2",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.83.2/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Ship shows live apps as Live, with each app's own icon, and shimmers while it reads. Ship and Insights now load in the background as soon as Slate opens."
+    "notes": "Ship's circles now sit inside the page margin, lined up with the headings."
   }
 }

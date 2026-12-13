@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.83.2",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.83.2/Slate.dmg",
+    "version": "0.84.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.84.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Ship's circles now sit inside the page margin, lined up with the headings."
+    "notes": "The send button turns into a red stop button while the assistant works, and shows the time after ten seconds. Copy is an icon. Notes shimmer on every save. Reorder the quick row, Open links, assistants and tabs in Settings, Ordering. Roadmaps have five levels."
   }
 }

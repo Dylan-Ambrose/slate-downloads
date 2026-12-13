@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.82.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.82.0/Slate.dmg",
+    "version": "0.82.1",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.82.1/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Every corner now uses one of three sizes, and the Mac draws squircles on buttons, rows and fields; the picked word in toggles is lifted; pick the model and effort from one menu under the chat box; a paperclip to attach."
+    "notes": "The space above each page now matches the space at its sides."
   }
 }

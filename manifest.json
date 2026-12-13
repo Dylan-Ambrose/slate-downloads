@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.86.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.86.0/Slate.dmg",
+    "version": "0.86.1",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.86.1/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Workspace opens on three suggested boards, one for each of your apps, beside a research board and templates. Send a note or an assistant reply to a board. Pin a board to Today."
+    "notes": "T3 Code connects from Settings without a terminal, and says why when it cannot. Today's line runs on between sections. Lungo stays signed in. Workspace templates start with cards."
   }
 }

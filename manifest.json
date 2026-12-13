@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.82.3",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.82.3/Slate.dmg",
+    "version": "0.82.4",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.82.4/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Search has a soft shadow under it and no line round it."
+    "notes": "Pages fade out softly under the tabs as you scroll. A task's assistant row is now just the assistants, with no extra words."
   }
 }

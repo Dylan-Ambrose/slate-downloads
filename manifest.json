@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.84.0",
+  "version": "0.85.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.84.0/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.85.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "The send button turns into a red stop button while the assistant works, and shows the time after ten seconds. Copy is an icon. Notes shimmer on every save. Reorder the quick row, Open links, assistants and tabs in Settings, Ordering. Roadmaps have five levels."
+    "Today's Mark done, Set percent and Settle are icons on the same line as Copy. A live app on Ship can take a goal, shown as how far along it is, like \u00a3120 of \u00a31,000 a month."
   ],
   "listed": false,
   "audience": "dev",

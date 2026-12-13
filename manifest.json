@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.82.4",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.82.4/Slate.dmg",
+    "version": "0.83.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.83.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Pages fade out softly under the tabs as you scroll. A task's assistant row is now just the assistants, with no extra words."
+    "notes": "Money opens on a new Insights page: what's costing you money, your key figures, and each app's numbers."
   }
 }

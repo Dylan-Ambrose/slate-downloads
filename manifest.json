@@ -17,9 +17,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.80.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.80.0/Slate.dmg",
+    "version": "0.81.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.81.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Every setting syncs across your devices, T3 Code can be your assistant, and Working towards on Today opens Roadmaps."
+    "notes": "Ship, a new tab for your apps on their way to the App Store; review boards; percent and folding sections on Today; drag and Undo in Notes; new code blocks."
   }
 }

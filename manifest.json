@@ -1,19 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.81.0",
+  "version": "0.82.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.81.0/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.82.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Ship: a new tab showing where each app is on its way to the App Store.",
-    "Review boards: pin numbered comments on pictures and send them to your assistant.",
-    "Today: set a percent on a step, fold sections, and choose what Today shows.",
-    "Notes: drag a note between folders with Undo, copy buttons, and new code blocks.",
-    "The assistant chat and the Accounts page have a fresh look."
+    "Every corner now uses one of three sizes, and the Mac draws squircles on buttons, rows and fields; the picked word in toggles is lifted; pick the model and effort from one menu under the chat box; a paperclip to attach."
   ],
   "listed": false,
   "audience": "dev",

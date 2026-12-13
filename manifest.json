@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.82.2",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.82.2/Slate.dmg",
+    "version": "0.82.3",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.82.3/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "The view toggles are now words on the page, the picked one on a quiet rounded fill."
+    "notes": "Search has a soft shadow under it and no line round it."
   }
 }

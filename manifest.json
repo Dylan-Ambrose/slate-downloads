@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.86.1",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.86.1/Slate.dmg",
+    "version": "0.87.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.87.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "T3 Code connects from Settings without a terminal, and says why when it cannot. Today's line runs on between sections. Lungo stays signed in. Workspace templates start with cards."
+    "notes": "Approve or decline assistant requests in chat. Refresh Ship to check App Store Connect now. A new Mac draft no longer hides an iPhone submission."
   }
 }

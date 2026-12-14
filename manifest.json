@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.86.1",
+  "version": "0.87.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.86.1/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.87.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "T3 Code connects from Settings without a terminal, and says why when it cannot. Today's line runs on between sections. Lungo stays signed in. Workspace templates start with cards."
+    "Approve or decline assistant requests in chat. Refresh Ship to check App Store Connect now. A new Mac draft no longer hides an iPhone submission."
   ],
   "listed": false,
   "audience": "dev",

@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.88.2",
+  "version": "0.89.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.88.2/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.89.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "The suggested asks in the chat now hide once a conversation starts, so the start of your draft stays in view. Today's ask box no longer fades the row just above it."
+    "Before you send, the ask box shows which brief goes with your question, and you can remove it. Times like 07:30 and 8 tonight are saved as typed. Today's tasks scroll on their own, so the money column is never cut. Ship ties each crash to one release. Finishing the day shows tomorrow's first task."
   ],
   "listed": false,
   "audience": "dev",

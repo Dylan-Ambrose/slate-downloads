@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.89.0",
+  "version": "0.89.1",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.89.0/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.89.1/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Before you send, the ask box shows which brief goes with your question, and you can remove it. Times like 07:30 and 8 tonight are saved as typed. Today's tasks scroll on their own, so the money column is never cut. Ship ties each crash to one release. Finishing the day shows tomorrow's first task."
+    "Adding a task for today shows what Slate added again, with Ask instead."
   ],
   "listed": false,
   "audience": "dev",

@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.88.2",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.88.2/Slate.dmg",
+    "version": "0.89.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.89.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "The suggested asks in the chat now hide once a conversation starts, so the start of your draft stays in view. Today's ask box no longer fades the row just above it."
+    "notes": "Before you send, the ask box shows which brief goes with your question, and you can remove it. Times like 07:30 and 8 tonight are saved as typed. Today's tasks scroll on their own, so the money column is never cut. Ship ties each crash to one release. Finishing the day shows tomorrow's first task."
   }
 }

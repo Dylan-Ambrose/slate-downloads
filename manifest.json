@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.87.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.87.0/Slate.dmg",
+    "version": "0.88.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.88.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Approve or decline assistant requests in chat. Refresh Ship to check App Store Connect now. A new Mac draft no longer hides an iPhone submission."
+    "notes": "Every page is redesigned. Type in Today's box and Slate works out whether it is a task or a question. When an assistant fails, Slate says why in plain words and offers Retry."
   }
 }

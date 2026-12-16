@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.88.1",
+  "version": "0.88.2",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.88.1/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.88.2/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Every page is redesigned. Type in Today's box and Slate works out whether it is a task or a question. When an assistant fails, Slate says why in plain words and offers Retry."
+    "The suggested asks in the chat now hide once a conversation starts, so the start of your draft stays in view. Today's ask box no longer fades the row just above it."
   ],
   "listed": false,
   "audience": "dev",

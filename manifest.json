@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.90.1",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.90.1/Slate.dmg",
+    "version": "0.91.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.91.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Fixes from review: undoing Ask instead no longer leaves a task twice, answer buttons pick the right task, Move to tomorrow never loses a task, \"Order 10 markers\" stays as typed, a brief is attached only for the client you name, and the Ship project picker looks right again."
+    "notes": "Accounts can connect a bank and keep its payments up to date on their own, for the accounts it is turned on for. Statement import stays as before."
   }
 }

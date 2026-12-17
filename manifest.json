@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.89.1",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.89.1/Slate.dmg",
+    "version": "0.90.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.90.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Adding a task for today shows what Slate added again, with Ask instead."
+    "notes": "The assistant only attaches a client's brief when you name that client. Its buttons check the change was saved before saying it worked. A drafted reply opens as an unsent Mail draft. Lots of smaller layout fixes across Today, Notes, Ship and Settings."
   }
 }

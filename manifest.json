@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.91.0",
+  "version": "0.92.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.91.0/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.92.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Accounts can connect a bank and keep its payments up to date on their own, for the accounts it is turned on for. Statement import stays as before."
+    "The assistant names the task each answer acts on, and shows you again anything that changed before it sends. Moving, ticking and adding tasks now finish whole or repair themselves on the next open. Ship never suggests submitting a build a crash could belong to."
   ],
   "listed": false,
   "audience": "dev",

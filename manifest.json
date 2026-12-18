@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.93.1",
+  "version": "0.94.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.93.1/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.94.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Fixes from the round 13 review: the assistant never attaches another client's brief, a task moved or undone around midnight lands once on the right day, Ship holds its advice when Apple history is incomplete, and a note that fails to open offers Try again."
+    "Buttons say what they do and keep to one line, the day rolls over cleanly at midnight, Suggested names its list plainly, and More below and More above sit where the hidden tasks are."
   ],
   "listed": false,
   "audience": "dev",

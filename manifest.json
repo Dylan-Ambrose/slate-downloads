@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.92.0",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.92.0/Slate.dmg",
+    "version": "0.92.1",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.92.1/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "The assistant names the task each answer acts on, and shows you again anything that changed before it sends. Moving, ticking and adding tasks now finish whole or repair themselves on the next open. Ship never suggests submitting a build a crash could belong to."
+    "notes": "Fixes from the round 12 review: the right client's brief on every draft, Today keeps your task in view and never doubles one, Ship stops advising a submit when crash data is missing, and clearer Retry, Stop and Storage messages."
   }
 }

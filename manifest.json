@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.94.0",
+  "version": "0.94.1",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.94.0/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.94.1/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Buttons say what they do and keep to one line, the day rolls over cleanly at midnight, Suggested names its list plainly, and More below and More above sit where the hidden tasks are."
+    "Fixes from the round 14 review: Undo only removes what it added, the assistant offers rather than sends a brief when another name is in the line, Ship tells apart two apps with the same name, and a finished day keeps your goal in view."
   ],
   "listed": false,
   "audience": "dev",

@@ -1,15 +1,15 @@
 {
   "id": "slate",
   "name": "Slate",
-  "version": "0.92.1",
+  "version": "0.93.0",
   "tag": "Work",
   "description": "The workspace: notes, subscriptions and product metrics in one place.",
-  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.92.1/Slate-Setup.exe",
+  "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.93.0/Slate-Setup.exe",
   "install_check_path": "%LOCALAPPDATA%\\Programs\\Guidance\\Apps\\Slate\\Slate.exe",
   "icon_url": "https://raw.githubusercontent.com/Dylan-Ambrose/slate-downloads/main/icon.png",
   "previous_names": [],
   "notes": [
-    "Fixes from the round 12 review: the right client's brief on every draft, Today keeps your task in view and never doubles one, Ship stops advising a submit when crash data is missing, and clearer Retry, Stop and Storage messages."
+    "Today shows your next call above the list and keeps the task you are on in view. Every money figure says which period it covers. The assistant's buttons and names no longer wrap or cut off, and More below only shows when there is more."
   ],
   "listed": false,
   "audience": "dev",

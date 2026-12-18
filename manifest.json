@@ -14,9 +14,9 @@
   "listed": false,
   "audience": "dev",
   "mac": {
-    "version": "0.92.1",
-    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.92.1/Slate.dmg",
+    "version": "0.93.0",
+    "download_url": "https://github.com/Dylan-Ambrose/slate-downloads/releases/download/v0.93.0/Slate.dmg",
     "install_check_path": "/Applications/Slate.app",
-    "notes": "Fixes from the round 12 review: the right client's brief on every draft, Today keeps your task in view and never doubles one, Ship stops advising a submit when crash data is missing, and clearer Retry, Stop and Storage messages."
+    "notes": "Today shows your next call above the list and keeps the task you are on in view. Every money figure says which period it covers. The assistant's buttons and names no longer wrap or cut off, and More below only shows when there is more."
   }
 }
